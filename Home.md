@@ -29,6 +29,9 @@ A new version of the Fast Multipole Method for the Laplace equation in three dim
 Navarro, Frenk, White. 1995 The Structure of Cold Dark Matter Halos
     https://arxiv.org/pdf/astro-ph/9508025
 
+Initial conditions for Cosmological simulations
+    https://arxiv.org/pdf/1505.05865
+
 ## Sample Code
 
 Implementing the Barnes-Hut Algorithm: Main Method
