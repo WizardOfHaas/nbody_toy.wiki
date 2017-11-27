@@ -18,3 +18,6 @@ Staggered Mesh Ewald: An Extension of the Smooth Particle-Mesh Ewald Method Addi
 
 (Fast Fourrier Transforms) 
     https://padas.ices.utexas.edu/static/papers/fmm-fft-mg14.pdf
+
+A new version of the Fast Multipole Method for the Laplace equation in three dimensions
+    http://dx.doi.org/10.1017/S0962492900002725
