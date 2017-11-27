@@ -4,6 +4,10 @@ Welcome to the nbody_toy wiki!
 perl5, MongoDB, C
 
 ## Research Resources
+
+Natalie Paper (good overview of methods)
+    https://arxiv.org/pdf/1503.08509.pdf
+
 PME Particle Mesh Ewald method details
     http://aip.scitation.org/doi/abs/10.1063/1.464397   
 
