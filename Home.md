@@ -14,7 +14,7 @@ Staggered Mesh Ewald: An Extension of the Smooth Particle-Mesh Ewald Method Addi
     http://pubs.acs.org/doi/full/10.1021/ct9001015
 
 (Tree fiddy) A Fast Algorithm for Particle Simulations
-https://pdfs.semanticscholar.org/9e45/5a55a6d5991c34fcda4060f7dbcef72ec9e5.pdf
+    https://pdfs.semanticscholar.org/9e45/5a55a6d5991c34fcda4060f7dbcef72ec9e5.pdf
 
 (Fast Fourrier Transforms) 
-padas.ices.utexas.edu/static/papers/fmm-fft-mg14.pdf
+    padas.ices.utexas.edu/static/papers/fmm-fft-mg14.pdf
