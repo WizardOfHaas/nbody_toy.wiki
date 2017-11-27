@@ -28,3 +28,8 @@ A new version of the Fast Multipole Method for the Laplace equation in three dim
 
 Navarro, Frenk, White. 1995 The Structure of Cold Dark Matter Halos
     https://arxiv.org/pdf/astro-ph/9508025
+
+## Sample Code
+
+Implementing the Barnes-Hut Algorithm: Main Method
+http://physics.princeton.edu/~fpretori/Nbody/code5.htm
