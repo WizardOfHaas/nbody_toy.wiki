@@ -12,3 +12,6 @@ Kaiser-Bessel Basis for the Particle-Mesh Interpolation
 
 Staggered Mesh Ewald: An Extension of the Smooth Particle-Mesh Ewald Method Adding Great Versatility
     http://pubs.acs.org/doi/full/10.1021/ct9001015
+
+(Tree fiddy) A Fast Algorithm for Particle Simulations
+https://pdfs.semanticscholar.org/9e45/5a55a6d5991c34fcda4060f7dbcef72ec9e5.pdf
