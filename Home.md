@@ -9,7 +9,10 @@ Natalie Paper (good overview of methods)
     https://arxiv.org/pdf/1503.08509.pdf
 
 PME Particle Mesh Ewald method details
-    http://aip.scitation.org/doi/abs/10.1063/1.464397   
+    http://aip.scitation.org/doi/abs/10.1063/1.464397
+
+Comparison of particle-mesh routines
+https://pdfs.semanticscholar.org/038c/7b73b3699bf3fac8320681471f1c76af9cf7.pdf   
 
 Kaiser-Bessel Basis for the Particle-Mesh Interpolation
     https://arxiv.org/pdf/1611.04661
