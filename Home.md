@@ -1,7 +1,7 @@
 Welcome to the nbody_toy wiki!
 
 ## Planed Toolchain
-perl5, MongoDB, C
+perl5, MongoDB, FORTRAN90
 
 ## Research Resources
 
