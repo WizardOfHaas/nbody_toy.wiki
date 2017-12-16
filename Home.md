@@ -38,6 +38,9 @@ Navarro, Frenk, White. 1995 The Structure of Cold Dark Matter Halos
 Initial conditions for Cosmological simulations
     https://arxiv.org/pdf/1505.05865
 
+Some OGNBody shit...
+    http://adsabs.harvard.edu/abs/1985ApJS...57..241E
+
 ## Sample Code
 
 Implementing the Barnes-Hut Algorithm: Main Method
